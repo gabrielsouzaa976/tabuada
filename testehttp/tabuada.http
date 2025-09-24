@@ -1,0 +1,3 @@
+@url = https://effective-acorn-5g5vvxrvggxg3v57x-3000.app.github.dev/
+
+GET {{url}}/api/v1?numero=4
